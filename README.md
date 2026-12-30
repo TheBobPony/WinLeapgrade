@@ -165,6 +165,10 @@ To only see what would be changed, use `--list` in place of the output name. For
 
 You don't need this to use the script. The patched setup uses a small helper DLL that is already built into `patch_setup.py`. Its source is in [`helper`](helper). To rebuild it, run `helper\build.cmd` (needs the Visual Studio 2019 C++ tools), then `python helper\embed.py`.
 
+## Licence
+
+[MIT](LICENSE). This covers the code here, not Windows or anything taken from your ISOs.
+
 ## Disclaimer
 
 Not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft. Use it at your own risk.
