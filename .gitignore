@@ -1,0 +1,6 @@
+__pycache__/
+*.iso
+*.obj
+*.exp
+*.lib
+*.dll
