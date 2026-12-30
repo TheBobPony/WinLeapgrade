@@ -24,8 +24,9 @@ Usage:  python patch_setup.py original.iso patched.iso [--vista vista.iso]
                              [options]
 
 The original ISO is only read. The patched copy is a new file. Needs Python 3.8+
-and nothing else. Only the English discs named above are supported; the Windows 8
-one is the original 9200 release with Windows 8 and Windows 8 Pro, and the Windows 8.1
+and nothing else. The discs it was made for are English. Other languages of the
+same releases should work but are untested; the --win10 and --win11 ISOs must then be in the
+same language as the original, as text files are copied from them. The Windows 8 one is the original 9200 release with Windows 8 and Windows 8 Pro, and the Windows 8.1
 one is "with Update" from 2014 with Windows 8.1 and Windows 8.1 Pro. The Windows 10 ones
 are 1507 from July 2015, 1511 as updated in April 2016, 1607 (January 2017), 1703 (July
 2017), 1709 (December 2017), 1803 (August 2019), 1809 (May 2021), 1903 (July 2020), 2004

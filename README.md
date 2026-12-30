@@ -62,7 +62,7 @@ On Windows 11, the checks for TPM, Secure Boot, UEFI, memory, processor and disk
 ## What you need
 
 - [Python](https://www.python.org/downloads/) 3.8 or newer. Nothing else to install.
-- An original **English** ISO of the Windows you want to upgrade to.
+- An original ISO of the Windows you want to upgrade to. See [Languages](#languages) if it isn't English.
 - Free disk space for a second copy of that ISO.
 - For most versions, one or more extra ISOs. The script borrows older setup parts from them:
 
@@ -86,7 +86,7 @@ On Windows 11, the checks for TPM, Secure Boot, UEFI, memory, processor and disk
 <details>
 <summary>Exact ISO versions that were used</summary>
 
-The script is made for these releases. Others may be refused or fail.
+The script is made for these releases, all in English. Other editions of the same release usually work too. It refuses builds that it doesn't know.
 
 | Windows | Release |
 |---|---|
@@ -107,6 +107,17 @@ The script is made for these releases. Others may be refused or fail.
 | 11 version 27H2 | Build 29728.1002, business editions |
 
 </details>
+
+## Languages
+
+All upgrades were tested with English ISOs. Other languages of the same releases should work, because Windows keeps most of its text in separate files, but they are **untested**.
+
+- To keep everything, use an ISO in the same language as your old Windows.
+- For Windows 10 version 1607 and later, and Windows 11, the `--win10` ISO must be in the same language as your ISO.
+- For Windows 11 version 27H2, the `--win11` ISO must be too.
+- The `--win8` and `--vista` ISOs can be in any language.
+
+The script checks the original bytes before each change. If something doesn't match, it stops and writes no ISO.
 
 ## How to use
 
